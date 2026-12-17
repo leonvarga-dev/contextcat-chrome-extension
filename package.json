@@ -1,0 +1,14 @@
+{
+  "name": "contextcat-chrome-extension",
+  "version": "1.0.0",
+  "description": "Manifest V3 Chrome Extension for ContextCat — instant 39-language graded short story picker & Episode 1 browser reading companion.",
+  "type": "module",
+  "private": true,
+  "author": "Leon Varga <hello@contextcat.app>",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "bash scripts/build-zip.sh",
+    "screenshots": "node scripts/capture-store-assets.mjs"
+  }
+}
